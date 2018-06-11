@@ -16,14 +16,14 @@ Detailed instructions on installing and configuring Container Station can be fou
 
 Open the Container Station app on your QNAP NAS, go to the `Create` section and then search for and Install the [oznu/unms](https://hub.docker.com/r/oznu/unms/) image.
 
-![Install oznu/unms docker image](/images/10-unms-qnap-install-image.png)
+[[/images/10-unms-qnap-install-image.png|Install oznu/unms docker image]]
 
 Make sure you select the `latest` tag:
 
-![Select latest tag](/images/20-unms-synology-select-tag.png)
+[[/images/20-unms-synology-select-tag.png|Select latest tag]]
 
 Accept the warning about 3rd-party Docker images:
-![Accept warning message] (/images/25-unms-qnap-warning-image.png)
+[[/images/25-unms-qnap-warning-image.png|Accept warning message]]
 
 ## 2. Create Container
 
