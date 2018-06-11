@@ -20,7 +20,7 @@ Open the Container Station app on your QNAP NAS, go to the `Create` section and 
 
 Make sure you select the `latest` tag:
 
-[[/images/20-unms-synology-select-tag.png|Select latest tag]]
+![[/images/20-unms-synology-select-tag.png|Select latest tag]]
 
 Accept the warning about 3rd-party Docker images:
 [[/images/25-unms-qnap-warning-image.png|Accept warning message]]
